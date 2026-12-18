@@ -1,0 +1,12 @@
+[package]
+name = "nlptoolkit-hmm"
+version = "0.0.1"
+edition = "2024"
+license = "	GPL-3.0-or-later"
+description = "Simple Hmm Libarry"
+repository = "https://github.com/StarlangSoftware/Hmm-Rust"
+
+[dependencies]
+nlptoolkit-math = "0.0.3"
+nlptoolkit-datastructure = "0.0.2"
+log = "0.4.35"
